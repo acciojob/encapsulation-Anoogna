@@ -1,5 +1,11 @@
 package com.driver;
 
 public class RWOnly {
-    private name = "Anoogna";
+    private String name = "Anoogna";
+    public String getName(){
+        return this.name;
+    }
+    public void setName(String name){
+        this.name = name;
+    }
 }
